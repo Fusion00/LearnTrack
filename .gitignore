@@ -1,0 +1,16 @@
+bin/
+out/
+target/
+*.class
+*.log
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+*.jar
+*.war
+.DS_Store
+.gradle/
+build/
+mvn-*.log
